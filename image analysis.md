@@ -27,6 +27,6 @@
 - [ ] [Face Photo Restorer](https://www.restorephotos.io/)
 - [ ] [Watermark Remover - Remove Watermarks Online from Images for Free](https://www.watermarkremover.io/)
 - [ ] [Intelligently transform your media – PixelBin](https://www.pixelbin.io/)
-- [ ] [Stable Diffusion Online](https://stablediffusionweb.com/)
+- [ ] [Yeri AI (formerly Stable Diffusion Online)](https://yeri.ai/)
 - [ ] [AI Image Classification & Authenticity Detection | AI or Not](https://www.aiornot.com/)
 - [ ] [Image Measurement](https://imagemeasurement.online/image/select)
