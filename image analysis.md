@@ -11,7 +11,7 @@
 - [ ] ([https://github.com/cqcore/Image-Research-OSINT](https://github.com/cqcore/Image-Research-OSINT))
 - [ ] [Remove Background from Image – remove.bg](https://www.remove.bg/)
 - [ ] [search4faces: поиск](https://search4faces.com/search.html)
-- [ ] [www.usersearch.ai](http://www.usersearch.ai/)
+- [ ] [UserSearch](https://usersearch.com/)
 - [ ] [www.geospy.ai](http://www.geospy.ai/)
 - [ ] [https://carnet.ai/](https://carnet.ai/)
 - [ ] [pictriev, face search engine](http://pictriev.com/)
